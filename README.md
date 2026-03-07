@@ -1,6 +1,8 @@
 # Eureka Server
 
-Este microservicio actúa como el **Service Discovery** del sistema, permitiendo que todos los microservicios se registren y se localicen dinámicamente sin necesidad de configurar URLs estáticas.
+Este microservicio actúa como el **Service Discovery** del sistema.
+
+Para la guía completa del ecosistema y el despliegue con Docker, visita el repositorio de **[Infraestructura y Guías](https://github.com/UniModelo-Projects/Exam_Microservices_Infrastructure)**.
 
 ## Detalles Técnicos
 - **Puerto:** 8761
