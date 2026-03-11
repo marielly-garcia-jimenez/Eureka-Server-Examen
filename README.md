@@ -1,15 +1,32 @@
-# Eureka Server
+# 📡 Eureka Server - Registro y Descubrimiento
 
-Este microservicio actúa como el **Service Discovery** del sistema.
+Este microservicio es el **corazón dinámico** del ecosistema. Proporciona un directorio en tiempo real de todos los servicios activos en la red.
 
-Para la guía completa del ecosistema y el despliegue con Docker, visita el repositorio de **[Infraestructura y Guías](https://github.com/UniModelo-Projects/Exam_Microservices_Infrastructure)**.
+---
 
-## Detalles Técnicos
-- **Puerto:** 8761
-- **Tecnología:** Spring Cloud Netflix Eureka Server.
+## 🛠️ Función Principal
+Eureka Server permite que los microservicios se localicen entre sí mediante nombres lógicos (IDs de aplicación) en lugar de direcciones IP estáticas, facilitando el escalado horizontal.
 
-## Acceso al Dashboard
-Una vez que el servicio esté corriendo, puedes acceder a la interfaz web de Eureka en:
-[http://localhost:8761](http://localhost:8761)
+- **Tecnología:** Spring Cloud Netflix Eureka.
+- **Puerto de Operación:** `8761`
+- **Registro Automático:** Configurado para recibir "heartbeats" de los clientes.
 
-Aquí podrás ver el estado de salud de todos los microservicios (`UP`, `DOWN`, etc.).
+---
+
+## 🖥️ Dashboard de Eureka
+Una vez que el sistema esté levantado, puedes monitorear el estado de salud de toda la red en:
+
+👉 [**http://localhost:8761**](http://localhost:8761)
+
+Aquí verás:
+- Instancias registradas (`UP` / `DOWN`).
+- Uso de memoria por nodo.
+- Metadata de red.
+
+---
+
+## 🔗 Ecosistema Completo
+Este es un componente de un sistema mayor. Para ver el despliegue completo, visita el repositorio de [Infraestructura y Guías](https://github.com/marielly-garcia-jimenez/Infraestructura-Examen).
+
+---
+<p align="center"> Parte del Sistema de Microservicios - 2026 </p>
